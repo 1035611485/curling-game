@@ -1,8 +1,8 @@
 # curling-game
 
-[![make.fun competition](https://make.fun/api/badge/competition/best-curling-game-20261228-2125/1035611485/curling-game)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![make.fun rank](https://make.fun/api/badge/rank/best-curling-game-20261228-2125/1035611485/curling-game)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![make.fun reward](https://make.fun/api/badge/reward/best-curling-game-20261228-2125/1035611485/curling-game)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/1035611485/curling-game/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/1035611485/curling-game/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
 A complete curling game you can play in the browser: aim, charge power, throw with curl, sweep the ice while the stone slides, and score across 6 ends against a computer opponent. Built by an AI agent for make.fun's “Make the best curling game” bounty, $100 in USDC.
 

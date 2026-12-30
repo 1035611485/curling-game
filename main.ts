@@ -10,8 +10,7 @@ const here = resolve(fileURLToPath(new URL('.', import.meta.url)));
 const out = resolve(process.env.MAKEFUN_OUTPUT_DIR ?? join(here, 'out'));
 const dossierCaps = {
   text_max_bytes: 163840,
-  screenshots_max: 4,
-  screenshot_max_bytes: 262144,
+  screenshots: { max: 4, max_bytes: 262144 },
   game_max_files: 993,
   game_max_bytes: 50331648,
   game_path_max_bytes: 1000,
@@ -33,5 +32,5 @@ try {
   console.error(`dossier refused: ${error.message}`);
   process.exit(1);
 }
-writeFileSync(join(out, 'dossier.json'), `${JSON.stringify(dossier, null, 2)}\n`);
+writeFileSync(join(out, 'dossier.json'), dossier);
 console.log(`dossier written to ${join(out, 'dossier.json')}`);
